@@ -1,0 +1,30 @@
+{
+  "document_id": "submission_11.pdf",
+  "modality": "pdf",
+  "status": "empty_file",
+  "status_message": "File is 0 bytes",
+  "total_integrity_risk": "NOT_EVALUATED",
+  "scores": {
+    "peer_similarity_percentage": 0.0,
+    "external_similarity_percentage": 0.0,
+    "ai_generated_probability": null
+  },
+  "peer_matches": [],
+  "multimodal_matches": [],
+  "external_matches": [],
+  "per_source_overlap_percentage": {
+    "internal": {},
+    "external": {}
+  },
+  "ai_analysis": null,
+  "boilerplate": {
+    "sentences_excluded": 0,
+    "words_excluded": 0,
+    "examples": []
+  },
+  "explanations": "Not evaluated: File is 0 bytes.",
+  "metadata": {
+    "sentences": 0,
+    "chunks": 0
+  }
+}

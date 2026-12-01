@@ -1,0 +1,110 @@
+{
+  "document_id": "submission_08.pdf",
+  "modality": "pdf",
+  "status": "ok",
+  "status_message": "",
+  "total_integrity_risk": "HIGH",
+  "scores": {
+    "peer_similarity_percentage": 0.0,
+    "external_similarity_percentage": 53.8,
+    "ai_generated_probability": 12.5
+  },
+  "peer_matches": [],
+  "multimodal_matches": [],
+  "external_matches": [
+    {
+      "matched_file": "supply_chain_resilience.md",
+      "matched_modality": "text",
+      "similarity_score": 0.946,
+      "chunk_similarity": 0.829,
+      "match_type": "verbatim",
+      "lexical_overlap": {
+        "jaccard": 0.91,
+        "char_ratio": 0.957
+      },
+      "query_passage": "Logistics Challenge 2026: Essay on Resilient Supply Chains Supply chain resilience is the ability of a supply network to anticipate, absorb and recover from disruptions while continuing to deliver goods to customers. The concept gained wide attention after a series of global shocks exposed how lean, single-source supply networks could stop production for weeks. A common measure of exposure is time to recover, which is the number of days a facility or supplier needs to return to full output after a disruption. When time to recover is compared with time to survive, the number of days the downstream network can keep serving demand from inventory, planners can see which nodes represent the largest risk.",
+      "matched_passage": "Supply chain resilience is the ability of a supply network to anticipate, absorb and recover from disruptions while continuing to deliver goods to customers. The concept gained wide attention after a series of global shocks exposed how lean, single-source supply networks could stop production for weeks. A common measure of exposure is time to recover, which is the number of days a facility or supplier needs to return to full output after a disruption. When time to recover is compared with time to survive, the number of days the downstream network can keep serving demand from inventory, planners can see which nodes represent the largest risk.",
+      "location": {
+        "query_page": 1,
+        "query_paragraph": "1-4",
+        "matched_paragraph": "2-4"
+      },
+      "sentence_alignments": [
+        {
+          "query_sentence": "Logistics Challenge 2026: Essay on Resilient Supply Chains",
+          "matched_sentence": "Supply chain resilience is the ability of a supply network to anticipate, absorb and recover from disruptions while continuing to deliver goods to customers.",
+          "cosine": 0.762,
+          "jaccard": 0.036,
+          "char_ratio": 0.121
+        },
+        {
+          "query_sentence": "Supply chain resilience is the ability of a supply network to anticipate, absorb and recover from disruptions while continuing to deliver goods to customers.",
+          "matched_sentence": "Supply chain resilience is the ability of a supply network to anticipate, absorb and recover from disruptions while continuing to deliver goods to customers.",
+          "cosine": 1.0,
+          "jaccard": 1.0,
+          "char_ratio": 1.0
+        },
+        {
+          "query_sentence": "The concept gained wide attention after a series of global shocks exposed how lean, single-source supply networks could stop production for weeks.",
+          "matched_sentence": "The concept gained wide attention after a series of global shocks exposed how lean, single-source supply networks could stop production for weeks.",
+          "cosine": 1.0,
+          "jaccard": 1.0,
+          "char_ratio": 1.0
+        },
+        {
+          "query_sentence": "A common measure of exposure is time to recover, which is the number of days a facility or supplier needs to return to full output after a disruption.",
+          "matched_sentence": "A common measure of exposure is time to recover, which is the number of days a facility or supplier needs to return to full output after a disruption.",
+          "cosine": 1.0,
+          "jaccard": 1.0,
+          "char_ratio": 1.0
+        },
+        {
+          "query_sentence": "When time to recover is compared with time to survive, the number of days the downstream network can keep serving demand from inventory, planners can see which nodes represent the largest risk.",
+          "matched_sentence": "When time to recover is compared with time to survive, the number of days the downstream network can keep serving demand from inventory, planners can see which nodes represent the largest risk.",
+          "cosine": 1.0,
+          "jaccard": 1.0,
+          "char_ratio": 1.0
+        }
+      ]
+    }
+  ],
+  "per_source_overlap_percentage": {
+    "internal": {},
+    "external": {
+      "supply_chain_resilience.md": 53.8
+    }
+  },
+  "ai_analysis": {
+    "probability": 12.5,
+    "confidence": "medium",
+    "signals": {
+      "log_perplexity": 4.492,
+      "perplexity": 89.299,
+      "burstiness": 0.71,
+      "length_cv": 0.399,
+      "stock_phrase_per_100w": 0.0,
+      "stock_phrases_found": [],
+      "n_words": 216,
+      "signal_scores": {
+        "log_perplexity": 0.009,
+        "burstiness": 0.026,
+        "length_cv": 0.442,
+        "stock_phrase_per_100w": 0.092
+      }
+    },
+    "note": ""
+  },
+  "boilerplate": {
+    "sentences_excluded": 0,
+    "words_excluded": 0,
+    "examples": []
+  },
+  "explanations": "No overlap with other submissions above threshold. External overlap 53.8%: supply_chain_resilience.md (53.8% of text, 1 passage, verbatim). AI-likelihood 12.5% (medium confidence).",
+  "metadata": {
+    "pages": 1,
+    "header_footer_blocks_removed": 1,
+    "n_words": 216,
+    "sentences": 11,
+    "chunks": 3
+  }
+}

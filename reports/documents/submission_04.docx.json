@@ -1,0 +1,56 @@
+{
+  "document_id": "submission_04.docx",
+  "modality": "docx",
+  "status": "ok",
+  "status_message": "",
+  "total_integrity_risk": "LOW",
+  "scores": {
+    "peer_similarity_percentage": 0.0,
+    "external_similarity_percentage": 0.0,
+    "ai_generated_probability": 6.0
+  },
+  "peer_matches": [],
+  "multimodal_matches": [],
+  "external_matches": [],
+  "per_source_overlap_percentage": {
+    "internal": {},
+    "external": {}
+  },
+  "ai_analysis": {
+    "probability": 6.0,
+    "confidence": "medium",
+    "signals": {
+      "log_perplexity": 4.358,
+      "perplexity": 78.066,
+      "burstiness": 0.764,
+      "length_cv": 0.554,
+      "stock_phrase_per_100w": 0.0,
+      "stock_phrases_found": [],
+      "n_words": 345,
+      "signal_scores": {
+        "log_perplexity": 0.017,
+        "burstiness": 0.013,
+        "length_cv": 0.102,
+        "stock_phrase_per_100w": 0.092
+      }
+    },
+    "note": ""
+  },
+  "boilerplate": {
+    "sentences_excluded": 10,
+    "words_excluded": 137,
+    "examples": [
+      "Case Prompt: Riverbend Dairy Cooperative is a farmer-owned cooperative with 4,200 member farms and annual revenue of 310 million dollars.",
+      "Its core products are fresh milk, yogurt and butter sold through 9,000 neighbourhood retailers.",
+      "Over the last three years, volumes have stagnated while plant-based milk brands have grown by 28 percent a year in the cooperative's home market."
+    ]
+  },
+  "explanations": "No overlap with other submissions above threshold. No overlap with the reference corpus. AI-likelihood 6.0% (medium confidence). 137 words of shared template text (case prompt, instructions, citations) were excluded before scoring.",
+  "metadata": {
+    "pages": 1,
+    "page_estimated": true,
+    "n_words": 345,
+    "sentences": 25,
+    "chunks": 3
+  }
+}

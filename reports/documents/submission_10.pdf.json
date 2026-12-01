@@ -1,0 +1,67 @@
+{
+  "document_id": "submission_10.pdf",
+  "modality": "pdf",
+  "status": "ok",
+  "status_message": "",
+  "total_integrity_risk": "MEDIUM",
+  "scores": {
+    "peer_similarity_percentage": 0.0,
+    "external_similarity_percentage": 0.0,
+    "ai_generated_probability": 87.8
+  },
+  "peer_matches": [],
+  "multimodal_matches": [],
+  "external_matches": [],
+  "per_source_overlap_percentage": {
+    "internal": {},
+    "external": {}
+  },
+  "ai_analysis": {
+    "probability": 87.8,
+    "confidence": "medium",
+    "signals": {
+      "log_perplexity": 3.088,
+      "perplexity": 21.925,
+      "burstiness": 0.975,
+      "length_cv": 0.349,
+      "stock_phrase_per_100w": 5.556,
+      "stock_phrases_found": [
+        "comprehensive",
+        "crucial role",
+        "endeavor",
+        "furthermore",
+        "holistic",
+        "key factors",
+        "leveraging",
+        "multifaceted",
+        "pivotal",
+        "plays a crucial",
+        "robust",
+        "seamless",
+        "ultimately",
+        "unlock the full potential"
+      ],
+      "n_words": 252,
+      "signal_scores": {
+        "log_perplexity": 0.91,
+        "burstiness": 0.001,
+        "length_cv": 0.595,
+        "stock_phrase_per_100w": 1.0
+      }
+    },
+    "note": ""
+  },
+  "boilerplate": {
+    "sentences_excluded": 0,
+    "words_excluded": 0,
+    "examples": []
+  },
+  "explanations": "No overlap with other submissions above threshold. No overlap with the reference corpus. AI-likelihood 87.8% (medium confidence); stock phrases: comprehensive, crucial role, endeavor, furthermore, holistic, key factors. Flagged for review on AI-likelihood alone; this is not evidence of copying.",
+  "metadata": {
+    "pages": 1,
+    "header_footer_blocks_removed": 0,
+    "n_words": 252,
+    "sentences": 15,
+    "chunks": 3
+  }
+}

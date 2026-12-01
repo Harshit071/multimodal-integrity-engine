@@ -1,0 +1,53 @@
+{
+  "document_id": "pitch_14.mp4",
+  "modality": "audio",
+  "status": "ok",
+  "status_message": "",
+  "total_integrity_risk": "LOW",
+  "scores": {
+    "peer_similarity_percentage": 0.0,
+    "external_similarity_percentage": 0.0,
+    "ai_generated_probability": 22.7
+  },
+  "peer_matches": [],
+  "multimodal_matches": [],
+  "external_matches": [],
+  "per_source_overlap_percentage": {
+    "internal": {},
+    "external": {}
+  },
+  "ai_analysis": {
+    "probability": 22.7,
+    "confidence": "low",
+    "signals": {
+      "log_perplexity": 5.064,
+      "perplexity": 158.195,
+      "burstiness": NaN,
+      "length_cv": 0.088,
+      "stock_phrase_per_100w": 0.0,
+      "stock_phrases_found": [],
+      "n_words": 48,
+      "signal_scores": {
+        "log_perplexity": 0.001,
+        "length_cv": 0.975,
+        "stock_phrase_per_100w": 0.092
+      }
+    },
+    "note": "short text (48 words); speech transcript: punctuation and phrasing come from ASR"
+  },
+  "boilerplate": {
+    "sentences_excluded": 0,
+    "words_excluded": 0,
+    "examples": []
+  },
+  "explanations": "No overlap with other submissions above threshold. No overlap with the reference corpus. AI-likelihood 22.7% (low confidence); short text (48 words); speech transcript: punctuation and phrasing come from ASR.",
+  "metadata": {
+    "duration_seconds": 21.0,
+    "asr_model": "whisper-base",
+    "asr_language": "en",
+    "asr_language_probability": 1,
+    "n_words": 50,
+    "sentences": 4,
+    "chunks": 1
+  }
+}

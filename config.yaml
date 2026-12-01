@@ -1,0 +1,23 @@
+# Overrides for integrity/config.py defaults. Every key is optional.
+embedding_model: sentence-transformers/all-MiniLM-L6-v2
+whisper_model: base            # tiny | base | small (faster-whisper names)
+ai_lm_model: distilgpt2
+device: cpu                    # cpu | cuda
+
+chunk_max_tokens: 128          # MiniLM was trained on 128-token inputs
+chunk_overlap_sentences: 1
+index_type: flat               # flat (exact) | hnsw (approximate, for large corpora)
+retrieval_top_k: 8
+
+chunk_candidate_threshold: 0.55   # retrieval floor
+chunk_match_threshold: 0.82       # passage-level match (rule b)
+sentence_match_threshold: 0.88    # single-sentence match (rule a)
+sentence_support_threshold: 0.55  # per-sentence support inside a matched passage
+
+boilerplate_enabled: true
+boilerplate_similarity: 0.92
+boilerplate_min_docs: 3
+
+risk_high_similarity_pct: 25.0
+risk_medium_similarity_pct: 8.0
+risk_ai_flag_pct: 70.0

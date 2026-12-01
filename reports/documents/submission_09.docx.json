@@ -1,0 +1,69 @@
+{
+  "document_id": "submission_09.docx",
+  "modality": "docx",
+  "status": "ok",
+  "status_message": "",
+  "total_integrity_risk": "MEDIUM",
+  "scores": {
+    "peer_similarity_percentage": 0.0,
+    "external_similarity_percentage": 0.0,
+    "ai_generated_probability": 90.5
+  },
+  "peer_matches": [],
+  "multimodal_matches": [],
+  "external_matches": [],
+  "per_source_overlap_percentage": {
+    "internal": {},
+    "external": {}
+  },
+  "ai_analysis": {
+    "probability": 90.5,
+    "confidence": "medium",
+    "signals": {
+      "log_perplexity": 3.054,
+      "perplexity": 21.204,
+      "burstiness": 1.029,
+      "length_cv": 0.312,
+      "stock_phrase_per_100w": 6.154,
+      "stock_phrases_found": [
+        "additionally",
+        "by embracing",
+        "first and foremost",
+        "foster",
+        "furthermore",
+        "holistic",
+        "in conclusion",
+        "in today's",
+        "it is important to note",
+        "landscape",
+        "leveraging",
+        "moreover",
+        "navigate",
+        "rapidly evolving",
+        "seamless",
+        "transformative"
+      ],
+      "n_words": 260,
+      "signal_scores": {
+        "log_perplexity": 0.923,
+        "burstiness": 0.0,
+        "length_cv": 0.701,
+        "stock_phrase_per_100w": 1.0
+      }
+    },
+    "note": ""
+  },
+  "boilerplate": {
+    "sentences_excluded": 0,
+    "words_excluded": 0,
+    "examples": []
+  },
+  "explanations": "No overlap with other submissions above threshold. No overlap with the reference corpus. AI-likelihood 90.5% (medium confidence); stock phrases: additionally, by embracing, first and foremost, foster, furthermore, holistic. Flagged for review on AI-likelihood alone; this is not evidence of copying.",
+  "metadata": {
+    "pages": 1,
+    "page_estimated": true,
+    "n_words": 260,
+    "sentences": 14,
+    "chunks": 3
+  }
+}

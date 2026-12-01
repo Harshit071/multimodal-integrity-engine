@@ -1,0 +1,161 @@
+{
+  "document_id": "submission_03.docx",
+  "modality": "docx",
+  "status": "ok",
+  "status_message": "",
+  "total_integrity_risk": "HIGH",
+  "scores": {
+    "peer_similarity_percentage": 65.0,
+    "external_similarity_percentage": 0.0,
+    "ai_generated_probability": 11.0
+  },
+  "peer_matches": [
+    {
+      "matched_file": "submission_07.docx",
+      "matched_modality": "docx",
+      "similarity_score": 0.906,
+      "chunk_similarity": 0.852,
+      "match_type": "paraphrase",
+      "lexical_overlap": {
+        "jaccard": 0.261,
+        "char_ratio": 0.438
+      },
+      "query_passage": "The plant-based segment is attractive mainly because of who buys it. Our survey of 60 shoppers outside two supermarkets found that buyers of oat and almond milk are younger, earn more, and switch brands often. Brand loyalty is weak, so a trusted local name like Riverbend can win share quickly if the product tastes right. We advise Riverbend to keep its dairy core and move into premium dairy first. Grass-fed milk, A2 milk and high-protein yogurt can be sold at a 30 to 40 percent price premium using the existing plants, the existing trucks and the existing farmers. This protects members' income while the company learns how to market a premium product. Plant-based products should come second, two years later, once Riverbend has premium marketing skills.",
+      "matched_passage": "What makes the plant-based category appealing is mostly the profile of its customers. When we questioned about sixty people leaving two large grocery stores, those purchasing oat or almond drinks turned out to be younger, better paid, and quick to change labels. Because loyalty to any one label is low, a familiar regional brand such as Riverbend could gain ground fast provided the drink tastes good. Our advice is that Riverbend should hold on to its milk business and expand into high-end dairy as the first step. Milk from grass-fed cows, A2 milk and yogurt rich in protein can command prices 30 to 40 percent higher while relying on the current factories, delivery fleet and farmer base. Doing this shields the income of members as the firm figures out how to promote upmarket goods. Moving into plant-based drinks ought to be the second phase, around twenty-four months afterwards, when the company has built up its premium marketing abilities.",
+      "location": {
+        "query_page": 1,
+        "query_page_estimated": true,
+        "query_paragraph": "3-5",
+        "matched_page": 1,
+        "matched_page_estimated": true,
+        "matched_paragraph": "3-5"
+      },
+      "sentence_alignments": [
+        {
+          "query_sentence": "The plant-based segment is attractive mainly because of who buys it.",
+          "matched_sentence": "What makes the plant-based category appealing is mostly the profile of its customers.",
+          "cosine": 0.771,
+          "jaccard": 0.25,
+          "char_ratio": 0.497
+        },
+        {
+          "query_sentence": "Our survey of 60 shoppers outside two supermarkets found that buyers of oat and almond milk are younger, earn more, and switch brands often.",
+          "matched_sentence": "When we questioned about sixty people leaving two large grocery stores, those purchasing oat or almond drinks turned out to be younger, better paid, and quick to change labels.",
+          "cosine": 0.682,
+          "jaccard": 0.111,
+          "char_ratio": 0.424
+        },
+        {
+          "query_sentence": "Brand loyalty is weak, so a trusted local name like Riverbend can win share quickly if the product tastes right.",
+          "matched_sentence": "Because loyalty to any one label is low, a familiar regional brand such as Riverbend could gain ground fast provided the drink tastes good.",
+          "cosine": 0.768,
+          "jaccard": 0.189,
+          "char_ratio": 0.494
+        },
+        {
+          "query_sentence": "We advise Riverbend to keep its dairy core and move into premium dairy first.",
+          "matched_sentence": "Our advice is that Riverbend should hold on to its milk business and expand into high-end dairy as the first step.",
+          "cosine": 0.872,
+          "jaccard": 0.25,
+          "char_ratio": 0.398
+        },
+        {
+          "query_sentence": "Grass-fed milk, A2 milk and high-protein yogurt can be sold at a 30 to 40 percent price premium using the existing plants, the existing trucks and the existing farmers.",
+          "matched_sentence": "Milk from grass-fed cows, A2 milk and yogurt rich in protein can command prices 30 to 40 percent higher while relying on the current factories, delivery fleet and farmer base.",
+          "cosine": 0.858,
+          "jaccard": 0.317,
+          "char_ratio": 0.542
+        },
+        {
+          "query_sentence": "This protects members' income while the company learns how to market a premium product.",
+          "matched_sentence": "Doing this shields the income of members as the firm figures out how to promote upmarket goods.",
+          "cosine": 0.647,
+          "jaccard": 0.25,
+          "char_ratio": 0.44
+        },
+        {
+          "query_sentence": "Plant-based products should come second, two years later, once Riverbend has premium marketing skills.",
+          "matched_sentence": "Moving into plant-based drinks ought to be the second phase, around twenty-four months afterwards, when the company has built up its premium marketing abilities.",
+          "cosine": 0.612,
+          "jaccard": 0.176,
+          "char_ratio": 0.548
+        }
+      ]
+    },
+    {
+      "matched_file": "submission_07.docx",
+      "matched_modality": "docx",
+      "similarity_score": 0.663,
+      "chunk_similarity": 0.852,
+      "match_type": "paraphrase",
+      "lexical_overlap": {
+        "jaccard": 0.091,
+        "char_ratio": 0.336
+      },
+      "query_passage": "Premium milk could simply pull customers away from regular Riverbend milk without growing the total.",
+      "matched_passage": "Our advice is that Riverbend should hold on to its milk business and expand into high-end dairy as the first step.",
+      "location": {
+        "query_page": 1,
+        "query_page_estimated": true,
+        "query_paragraph": 6,
+        "matched_page": 1,
+        "matched_page_estimated": true,
+        "matched_paragraph": 4
+      },
+      "sentence_alignments": [
+        {
+          "query_sentence": "Premium milk could simply pull customers away from regular Riverbend milk without growing the total.",
+          "matched_sentence": "Our advice is that Riverbend should hold on to its milk business and expand into high-end dairy as the first step.",
+          "cosine": 0.663,
+          "jaccard": 0.091,
+          "char_ratio": 0.336
+        }
+      ]
+    }
+  ],
+  "multimodal_matches": [],
+  "external_matches": [],
+  "per_source_overlap_percentage": {
+    "internal": {
+      "submission_07.docx": 65.0
+    },
+    "external": {}
+  },
+  "ai_analysis": {
+    "probability": 11.0,
+    "confidence": "medium",
+    "signals": {
+      "log_perplexity": 4.124,
+      "perplexity": 61.813,
+      "burstiness": 0.77,
+      "length_cv": 0.461,
+      "stock_phrase_per_100w": 0.0,
+      "stock_phrases_found": [],
+      "n_words": 358,
+      "signal_scores": {
+        "log_perplexity": 0.054,
+        "burstiness": 0.012,
+        "length_cv": 0.268,
+        "stock_phrase_per_100w": 0.092
+      }
+    },
+    "note": ""
+  },
+  "boilerplate": {
+    "sentences_excluded": 10,
+    "words_excluded": 137,
+    "examples": [
+      "Case Prompt: Riverbend Dairy Cooperative is a farmer-owned cooperative with 4,200 member farms and annual revenue of 310 million dollars.",
+      "Its core products are fresh milk, yogurt and butter sold through 9,000 neighbourhood retailers.",
+      "Over the last three years, volumes have stagnated while plant-based milk brands have grown by 28 percent a year in the cooperative's home market."
+    ]
+  },
+  "explanations": "Internal overlap 65.0%: submission_07.docx (65.0% of text, 2 passages, paraphrase). No overlap with the reference corpus. AI-likelihood 11.0% (medium confidence). 137 words of shared template text (case prompt, instructions, citations) were excluded before scoring.",
+  "metadata": {
+    "pages": 1,
+    "page_estimated": true,
+    "n_words": 358,
+    "sentences": 25,
+    "chunks": 3
+  }
+}

@@ -1,0 +1,13 @@
+query \ source,pitch_13.mp4,pitch_14.mp4,submission_01.pdf,submission_02.pdf,submission_03.docx,submission_04.docx,submission_05.pdf,submission_06.docx,submission_07.docx,submission_08.pdf,submission_09.docx,submission_10.pdf
+pitch_13.mp4,,0.0,87.7,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+pitch_14.mp4,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+submission_01.pdf,18.2,0.0,,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+submission_02.pdf,0.0,0.0,0.0,,0.0,0.0,0.0,100.0,0.0,0.0,0.0,0.0
+submission_03.docx,0.0,0.0,0.0,0.0,,0.0,0.0,0.0,65.0,0.0,0.0,0.0
+submission_04.docx,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0,0.0
+submission_05.pdf,0.0,0.0,0.0,0.0,0.0,0.0,,0.0,0.0,0.0,0.0,0.0
+submission_06.docx,0.0,0.0,0.0,100.0,0.0,0.0,0.0,,0.0,0.0,0.0,0.0
+submission_07.docx,0.0,0.0,0.0,0.0,59.6,0.0,0.0,0.0,,0.0,0.0,0.0
+submission_08.pdf,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,0.0,0.0
+submission_09.docx,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,,0.0
+submission_10.pdf,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0,

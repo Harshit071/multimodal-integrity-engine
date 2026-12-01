@@ -1,0 +1,97 @@
+{
+  "document_id": "pitch_13.mp4",
+  "modality": "audio",
+  "status": "ok",
+  "status_message": "",
+  "total_integrity_risk": "HIGH",
+  "scores": {
+    "peer_similarity_percentage": 87.7,
+    "external_similarity_percentage": 0.0,
+    "ai_generated_probability": 14.4
+  },
+  "peer_matches": [],
+  "multimodal_matches": [
+    {
+      "matched_file": "submission_01.pdf",
+      "matched_modality": "pdf",
+      "similarity_score": 0.919,
+      "chunk_similarity": 0.823,
+      "match_type": "verbatim",
+      "lexical_overlap": {
+        "jaccard": 0.879,
+        "char_ratio": 0.984
+      },
+      "query_passage": "Our recommendation is to acquire the oat milk startup rather than build a range from scratch. Building in-house would take roughly 18 months because riverband has no oat processing line, no supplier contracts for oats, and no brand permission to sell outside dairy. Buying gets the cooperative a working plant, a recipe that already passed consumer tests, and a team that knows the category.",
+      "matched_passage": "Our recommendation is to acquire the oat milk start-up rather than build a range from scratch. Building in-house would take roughly eighteen months because Riverbend has no oat processing line, no supplier contracts for oats, and no brand permission to sell outside dairy. Buying gets the cooperative a working plant, a recipe that already passed consumer tests, and a team that knows the category.",
+      "location": {
+        "query_timestamp": "00:00:03 - 00:00:26",
+        "matched_page": 2,
+        "matched_paragraph": 6
+      },
+      "sentence_alignments": [
+        {
+          "query_sentence": "Our recommendation is to acquire the oat milk startup rather than build a range from scratch.",
+          "matched_sentence": "Our recommendation is to acquire the oat milk start-up rather than build a range from scratch.",
+          "cosine": 0.974,
+          "jaccard": 0.833,
+          "char_ratio": 0.995
+        },
+        {
+          "query_sentence": "Building in-house would take roughly 18 months because riverband has no oat processing line, no supplier contracts for oats, and no brand permission to sell outside dairy.",
+          "matched_sentence": "Building in-house would take roughly eighteen months because Riverbend has no oat processing line, no supplier contracts for oats, and no brand permission to sell outside dairy.",
+          "cosine": 0.908,
+          "jaccard": 0.857,
+          "char_ratio": 0.966
+        },
+        {
+          "query_sentence": "Buying gets the cooperative a working plant, a recipe that already passed consumer tests, and a team that knows the category.",
+          "matched_sentence": "Buying gets the cooperative a working plant, a recipe that already passed consumer tests, and a team that knows the category.",
+          "cosine": 1.0,
+          "jaccard": 1.0,
+          "char_ratio": 1.0
+        }
+      ]
+    }
+  ],
+  "external_matches": [],
+  "per_source_overlap_percentage": {
+    "internal": {
+      "submission_01.pdf": 87.7
+    },
+    "external": {}
+  },
+  "ai_analysis": {
+    "probability": 14.4,
+    "confidence": "low",
+    "signals": {
+      "log_perplexity": 4.989,
+      "perplexity": 146.815,
+      "burstiness": NaN,
+      "length_cv": 0.362,
+      "stock_phrase_per_100w": 0.0,
+      "stock_phrases_found": [],
+      "n_words": 73,
+      "signal_scores": {
+        "log_perplexity": 0.001,
+        "length_cv": 0.555,
+        "stock_phrase_per_100w": 0.092
+      }
+    },
+    "note": "short text (73 words); speech transcript: punctuation and phrasing come from ASR"
+  },
+  "boilerplate": {
+    "sentences_excluded": 0,
+    "words_excluded": 0,
+    "examples": []
+  },
+  "explanations": "Internal overlap 87.7%: submission_01.pdf (87.7% of text, 1 passage, verbatim). No overlap with the reference corpus. AI-likelihood 14.4% (low confidence); short text (73 words); speech transcript: punctuation and phrasing come from ASR.",
+  "metadata": {
+    "duration_seconds": 30.2,
+    "asr_model": "whisper-base",
+    "asr_language": "en",
+    "asr_language_probability": 1,
+    "n_words": 73,
+    "sentences": 4,
+    "chunks": 1
+  }
+}

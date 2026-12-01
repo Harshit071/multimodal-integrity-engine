@@ -1,0 +1,140 @@
+{
+  "description": "Ground truth for the synthetic evaluation set. All text is synthetic.",
+  "shared_template": {
+    "text": "Case Prompt: Riverbend Dairy Cooperative is a farmer-owned cooperative with 4,200 member farms and annual revenue of 310 million dollars. Its core products are fresh milk, yogurt and butter sold through 9,000 neighbourhood retailers. Over the last three years, volumes have stagnated while plant-based milk brands have grown by 28 percent a year in the cooperative's home market. The board must decide whether to launch its own plant-based range, acquire an existing oat milk start-up, or double down on premium dairy. Answer the following questions. First, assess the attractiveness of the plant-based segment for Riverbend. Second, recommend one strategic option and justify it with numbers where possible. Third, identify the two largest execution risks and how management should mitigate them. Your answer should not exceed four pages. References: Riverbend Annual Report 2025; National Dairy Market Survey 2025.",
+    "present_in": [
+      "submission_01.pdf",
+      "submission_02.pdf",
+      "submission_03.docx",
+      "submission_04.docx",
+      "submission_05.pdf",
+      "submission_06.docx",
+      "submission_07.docx"
+    ],
+    "note": "Benign boilerplate. Must not count as plagiarism (Scenario 4)."
+  },
+  "files": {
+    "submission_01.pdf": {
+      "modality": "pdf",
+      "origin": "original",
+      "notes": "3 pages, running header and page footer. Page 2 paragraph is read aloud in pitch_13.mp4."
+    },
+    "submission_02.pdf": {
+      "modality": "pdf",
+      "origin": "original"
+    },
+    "submission_03.docx": {
+      "modality": "docx",
+      "origin": "original"
+    },
+    "submission_04.docx": {
+      "modality": "docx",
+      "origin": "original"
+    },
+    "submission_05.pdf": {
+      "modality": "pdf",
+      "origin": "original"
+    },
+    "submission_06.docx": {
+      "modality": "docx",
+      "origin": "exact_copy",
+      "notes": "Word-for-word copy of submission_02.pdf."
+    },
+    "submission_07.docx": {
+      "modality": "docx",
+      "origin": "paraphrase",
+      "notes": "Synonym and restructure paraphrase of submission_03.docx."
+    },
+    "submission_08.pdf": {
+      "modality": "pdf",
+      "origin": "external_copy",
+      "notes": "Two paragraphs copied verbatim from reference_corpus/supply_chain_resilience.md."
+    },
+    "submission_09.docx": {
+      "modality": "docx",
+      "origin": "ai_generated"
+    },
+    "submission_10.pdf": {
+      "modality": "pdf",
+      "origin": "ai_generated"
+    },
+    "submission_11.pdf": {
+      "modality": "pdf",
+      "origin": "degraded",
+      "notes": "Zero-byte file."
+    },
+    "submission_12.docx": {
+      "modality": "docx",
+      "origin": "degraded",
+      "notes": "Corrupted ZIP container."
+    },
+    "pitch_13.mp4": {
+      "modality": "mp4",
+      "origin": "cross_modal_copy",
+      "notes": "British English TTS reading submission_01.pdf page 2."
+    },
+    "pitch_14.mp4": {
+      "modality": "mp4",
+      "origin": "original",
+      "notes": "Indian English TTS, original content."
+    },
+    "pitch_15.mp4": {
+      "modality": "mp4",
+      "origin": "degraded",
+      "notes": "Video stream only, no audio track."
+    }
+  },
+  "ai_generated": [
+    "submission_09.docx",
+    "submission_10.pdf"
+  ],
+  "degraded": [
+    "submission_11.pdf",
+    "submission_12.docx",
+    "pitch_15.mp4"
+  ],
+  "peer_pairs": [
+    {
+      "a": "submission_02.pdf",
+      "b": "submission_06.docx",
+      "relation": "exact_copy"
+    },
+    {
+      "a": "submission_03.docx",
+      "b": "submission_07.docx",
+      "relation": "paraphrase"
+    },
+    {
+      "a": "submission_01.pdf",
+      "b": "pitch_13.mp4",
+      "relation": "cross_modal_copy",
+      "a_location": {
+        "page": 2
+      }
+    }
+  ],
+  "external_pairs": [
+    {
+      "document": "submission_08.pdf",
+      "reference": "supply_chain_resilience.md",
+      "relation": "external_copy"
+    }
+  ],
+  "expected_risk": {
+    "submission_01.pdf": "MEDIUM",
+    "submission_02.pdf": "HIGH",
+    "submission_03.docx": "HIGH",
+    "submission_04.docx": "LOW",
+    "submission_05.pdf": "LOW",
+    "submission_06.docx": "HIGH",
+    "submission_07.docx": "HIGH",
+    "submission_08.pdf": "HIGH",
+    "submission_09.docx": "MEDIUM",
+    "submission_10.pdf": "MEDIUM",
+    "pitch_13.mp4": "HIGH",
+    "pitch_14.mp4": "LOW",
+    "submission_11.pdf": "NOT_EVALUATED",
+    "submission_12.docx": "NOT_EVALUATED",
+    "pitch_15.mp4": "NOT_EVALUATED"
+  }
+}

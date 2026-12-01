@@ -1,0 +1,698 @@
+{
+  "config": {
+    "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+    "whisper_model": "base",
+    "whisper_compute_type": "int8",
+    "whisper_language": "en",
+    "ai_lm_model": "distilgpt2",
+    "device": "cpu",
+    "max_media_seconds": 600,
+    "min_document_words": 15,
+    "min_sentence_words": 5,
+    "chunk_max_tokens": 128,
+    "chunk_overlap_sentences": 1,
+    "index_type": "flat",
+    "retrieval_top_k": 8,
+    "chunk_candidate_threshold": 0.55,
+    "chunk_match_threshold": 0.82,
+    "sentence_match_threshold": 0.88,
+    "sentence_support_threshold": 0.55,
+    "verbatim_jaccard": 0.8,
+    "near_verbatim_jaccard": 0.5,
+    "boilerplate_enabled": true,
+    "boilerplate_similarity": 0.92,
+    "boilerplate_min_docs": 3,
+    "ai_min_words": 80,
+    "risk_high_similarity_pct": 25.0,
+    "risk_medium_similarity_pct": 8.0,
+    "risk_ai_flag_pct": 70.0,
+    "max_matches_in_markdown": 10
+  },
+  "main": {
+    "internal": {
+      "tp": 3,
+      "fp": 0,
+      "fn": 0,
+      "tn": 63,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "false_positives": [],
+      "false_negatives": []
+    },
+    "external": {
+      "tp": 1,
+      "fp": 0,
+      "fn": 0,
+      "tn": 47,
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "false_positives": [],
+      "false_negatives": []
+    },
+    "internal_coverage": {
+      "pitch_13.mp4 <-> submission_01.pdf": 87.7,
+      "submission_02.pdf <-> submission_06.docx": 100.0,
+      "submission_03.docx <-> submission_07.docx": 65.0
+    },
+    "external_coverage": {
+      "submission_08.pdf -> supply_chain_resilience.md": 53.8
+    }
+  },
+  "peer_pair_detail": [
+    {
+      "a": "submission_02.pdf",
+      "b": "submission_06.docx",
+      "relation": "exact_copy",
+      "detected": true,
+      "max_coverage_pct": 100.0
+    },
+    {
+      "a": "submission_03.docx",
+      "b": "submission_07.docx",
+      "relation": "paraphrase",
+      "detected": true,
+      "max_coverage_pct": 65.0
+    },
+    {
+      "a": "submission_01.pdf",
+      "b": "pitch_13.mp4",
+      "relation": "cross_modal_copy",
+      "a_location": {
+        "page": 2
+      },
+      "detected": true,
+      "max_coverage_pct": 87.7
+    }
+  ],
+  "paraphrase_pair": {
+    "word_jaccard": 0.266,
+    "char_ratio_levenshtein_like": 0.452,
+    "embedding_cosine": 0.854
+  },
+  "sweep": [
+    {
+      "chunk_tokens": 64,
+      "chunk_match": 0.78,
+      "sentence_match": 0.85,
+      "internal_p": 0.6,
+      "internal_r": 1.0,
+      "external_p": 0.5,
+      "external_r": 1.0,
+      "paraphrase_coverage": 59.9
+    },
+    {
+      "chunk_tokens": 64,
+      "chunk_match": 0.78,
+      "sentence_match": 0.88,
+      "internal_p": 0.6,
+      "internal_r": 1.0,
+      "external_p": 0.5,
+      "external_r": 1.0,
+      "paraphrase_coverage": 59.9
+    },
+    {
+      "chunk_tokens": 64,
+      "chunk_match": 0.8,
+      "sentence_match": 0.85,
+      "internal_p": 0.75,
+      "internal_r": 1.0,
+      "external_p": 0.5,
+      "external_r": 1.0,
+      "paraphrase_coverage": 46.5
+    },
+    {
+      "chunk_tokens": 64,
+      "chunk_match": 0.8,
+      "sentence_match": 0.88,
+      "internal_p": 0.75,
+      "internal_r": 1.0,
+      "external_p": 1.0,
+      "external_r": 1.0,
+      "paraphrase_coverage": 46.5
+    },
+    {
+      "chunk_tokens": 64,
+      "chunk_match": 0.82,
+      "sentence_match": 0.85,
+      "internal_p": 1.0,
+      "internal_r": 1.0,
+      "external_p": 0.5,
+      "external_r": 1.0,
+      "paraphrase_coverage": 35.5
+    },
+    {
+      "chunk_tokens": 64,
+      "chunk_match": 0.82,
+      "sentence_match": 0.88,
+      "internal_p": 1.0,
+      "internal_r": 1.0,
+      "external_p": 1.0,
+      "external_r": 1.0,
+      "paraphrase_coverage": 35.5
+    },
+    {
+      "chunk_tokens": 64,
+      "chunk_match": 0.85,
+      "sentence_match": 0.85,
+      "internal_p": 1.0,
+      "internal_r": 1.0,
+      "external_p": 0.5,
+      "external_r": 1.0,
+      "paraphrase_coverage": 26.3
+    },
+    {
+      "chunk_tokens": 64,
+      "chunk_match": 0.85,
+      "sentence_match": 0.88,
+      "internal_p": 1.0,
+      "internal_r": 1.0,
+      "external_p": 1.0,
+      "external_r": 1.0,
+      "paraphrase_coverage": 26.3
+    },
+    {
+      "chunk_tokens": 64,
+      "chunk_match": 0.88,
+      "sentence_match": 0.85,
+      "internal_p": 1.0,
+      "internal_r": 1.0,
+      "external_p": 0.5,
+      "external_r": 1.0,
+      "paraphrase_coverage": 19.8
+    },
+    {
+      "chunk_tokens": 64,
+      "chunk_match": 0.88,
+      "sentence_match": 0.88,
+      "internal_p": 1.0,
+      "internal_r": 1.0,
+      "external_p": 1.0,
+      "external_r": 1.0,
+      "paraphrase_coverage": 19.8
+    },
+    {
+      "chunk_tokens": 128,
+      "chunk_match": 0.78,
+      "sentence_match": 0.85,
+      "internal_p": 1.0,
+      "internal_r": 1.0,
+      "external_p": 0.5,
+      "external_r": 1.0,
+      "paraphrase_coverage": 65.0
+    },
+    {
+      "chunk_tokens": 128,
+      "chunk_match": 0.78,
+      "sentence_match": 0.88,
+      "internal_p": 1.0,
+      "internal_r": 1.0,
+      "external_p": 1.0,
+      "external_r": 1.0,
+      "paraphrase_coverage": 65.0
+    },
+    {
+      "chunk_tokens": 128,
+      "chunk_match": 0.8,
+      "sentence_match": 0.85,
+      "internal_p": 1.0,
+      "internal_r": 1.0,
+      "external_p": 0.5,
+      "external_r": 1.0,
+      "paraphrase_coverage": 65.0
+    },
+    {
+      "chunk_tokens": 128,
+      "chunk_match": 0.8,
+      "sentence_match": 0.88,
+      "internal_p": 1.0,
+      "internal_r": 1.0,
+      "external_p": 1.0,
+      "external_r": 1.0,
+      "paraphrase_coverage": 65.0
+    },
+    {
+      "chunk_tokens": 128,
+      "chunk_match": 0.82,
+      "sentence_match": 0.85,
+      "internal_p": 1.0,
+      "internal_r": 1.0,
+      "external_p": 0.5,
+      "external_r": 1.0,
+      "paraphrase_coverage": 65.0
+    },
+    {
+      "chunk_tokens": 128,
+      "chunk_match": 0.82,
+      "sentence_match": 0.88,
+      "internal_p": 1.0,
+      "internal_r": 1.0,
+      "external_p": 1.0,
+      "external_r": 1.0,
+      "paraphrase_coverage": 65.0
+    },
+    {
+      "chunk_tokens": 128,
+      "chunk_match": 0.85,
+      "sentence_match": 0.85,
+      "internal_p": 1.0,
+      "internal_r": 1.0,
+      "external_p": 0.5,
+      "external_r": 1.0,
+      "paraphrase_coverage": 39.6
+    },
+    {
+      "chunk_tokens": 128,
+      "chunk_match": 0.85,
+      "sentence_match": 0.88,
+      "internal_p": 1.0,
+      "internal_r": 1.0,
+      "external_p": 1.0,
+      "external_r": 1.0,
+      "paraphrase_coverage": 34.7
+    },
+    {
+      "chunk_tokens": 128,
+      "chunk_match": 0.88,
+      "sentence_match": 0.85,
+      "internal_p": 1.0,
+      "internal_r": 1.0,
+      "external_p": 0.5,
+      "external_r": 1.0,
+      "paraphrase_coverage": 19.8
+    },
+    {
+      "chunk_tokens": 128,
+      "chunk_match": 0.88,
+      "sentence_match": 0.88,
+      "internal_p": 1.0,
+      "internal_r": 0.667,
+      "external_p": 1.0,
+      "external_r": 1.0,
+      "paraphrase_coverage": 0.0
+    },
+    {
+      "chunk_tokens": 256,
+      "chunk_match": 0.78,
+      "sentence_match": 0.85,
+      "internal_p": 0.273,
+      "internal_r": 1.0,
+      "external_p": 0.5,
+      "external_r": 1.0,
+      "paraphrase_coverage": 72.8
+    },
+    {
+      "chunk_tokens": 256,
+      "chunk_match": 0.78,
+      "sentence_match": 0.88,
+      "internal_p": 0.273,
+      "internal_r": 1.0,
+      "external_p": 1.0,
+      "external_r": 1.0,
+      "paraphrase_coverage": 72.8
+    },
+    {
+      "chunk_tokens": 256,
+      "chunk_match": 0.8,
+      "sentence_match": 0.85,
+      "internal_p": 0.6,
+      "internal_r": 1.0,
+      "external_p": 0.5,
+      "external_r": 1.0,
+      "paraphrase_coverage": 72.8
+    },
+    {
+      "chunk_tokens": 256,
+      "chunk_match": 0.8,
+      "sentence_match": 0.88,
+      "internal_p": 0.6,
+      "internal_r": 1.0,
+      "external_p": 1.0,
+      "external_r": 1.0,
+      "paraphrase_coverage": 72.8
+    },
+    {
+      "chunk_tokens": 256,
+      "chunk_match": 0.82,
+      "sentence_match": 0.85,
+      "internal_p": 1.0,
+      "internal_r": 1.0,
+      "external_p": 0.5,
+      "external_r": 1.0,
+      "paraphrase_coverage": 72.8
+    },
+    {
+      "chunk_tokens": 256,
+      "chunk_match": 0.82,
+      "sentence_match": 0.88,
+      "internal_p": 1.0,
+      "internal_r": 1.0,
+      "external_p": 1.0,
+      "external_r": 1.0,
+      "paraphrase_coverage": 72.8
+    },
+    {
+      "chunk_tokens": 256,
+      "chunk_match": 0.85,
+      "sentence_match": 0.85,
+      "internal_p": 1.0,
+      "internal_r": 1.0,
+      "external_p": 0.5,
+      "external_r": 1.0,
+      "paraphrase_coverage": 72.8
+    },
+    {
+      "chunk_tokens": 256,
+      "chunk_match": 0.85,
+      "sentence_match": 0.88,
+      "internal_p": 1.0,
+      "internal_r": 1.0,
+      "external_p": 1.0,
+      "external_r": 1.0,
+      "paraphrase_coverage": 72.8
+    },
+    {
+      "chunk_tokens": 256,
+      "chunk_match": 0.88,
+      "sentence_match": 0.85,
+      "internal_p": 1.0,
+      "internal_r": 1.0,
+      "external_p": 0.5,
+      "external_r": 1.0,
+      "paraphrase_coverage": 19.8
+    },
+    {
+      "chunk_tokens": 256,
+      "chunk_match": 0.88,
+      "sentence_match": 0.88,
+      "internal_p": 1.0,
+      "internal_r": 0.667,
+      "external_p": 1.0,
+      "external_r": 1.0,
+      "paraphrase_coverage": 0.0
+    }
+  ],
+  "ablations": {
+    "no_boilerplate_filter": {
+      "tp": 3,
+      "fp": 19,
+      "fn": 0,
+      "precision": 0.136,
+      "recall": 1.0,
+      "false_positives": [
+        [
+          "submission_01.pdf",
+          "submission_02.pdf"
+        ],
+        [
+          "submission_01.pdf",
+          "submission_03.docx"
+        ],
+        [
+          "submission_01.pdf",
+          "submission_04.docx"
+        ],
+        [
+          "submission_01.pdf",
+          "submission_05.pdf"
+        ],
+        [
+          "submission_01.pdf",
+          "submission_06.docx"
+        ],
+        [
+          "submission_01.pdf",
+          "submission_07.docx"
+        ],
+        [
+          "submission_02.pdf",
+          "submission_03.docx"
+        ],
+        [
+          "submission_02.pdf",
+          "submission_04.docx"
+        ],
+        [
+          "submission_02.pdf",
+          "submission_05.pdf"
+        ],
+        [
+          "submission_02.pdf",
+          "submission_07.docx"
+        ],
+        [
+          "submission_03.docx",
+          "submission_04.docx"
+        ],
+        [
+          "submission_03.docx",
+          "submission_05.pdf"
+        ],
+        [
+          "submission_03.docx",
+          "submission_06.docx"
+        ],
+        [
+          "submission_04.docx",
+          "submission_05.pdf"
+        ],
+        [
+          "submission_04.docx",
+          "submission_06.docx"
+        ],
+        [
+          "submission_04.docx",
+          "submission_07.docx"
+        ],
+        [
+          "submission_05.pdf",
+          "submission_06.docx"
+        ],
+        [
+          "submission_05.pdf",
+          "submission_07.docx"
+        ],
+        [
+          "submission_06.docx",
+          "submission_07.docx"
+        ]
+      ]
+    },
+    "sentence_rule_only": {
+      "tp": 2,
+      "fp": 0,
+      "fn": 1,
+      "precision": 1.0,
+      "recall": 0.667,
+      "paraphrase_coverage": 0.0
+    },
+    "hnsw_index": {
+      "tp": 3,
+      "fp": 0,
+      "fn": 0
+    }
+  },
+  "template": {
+    "template_sentences_marked_per_doc": {
+      "submission_01.pdf": 10,
+      "submission_02.pdf": 10,
+      "submission_03.docx": 10,
+      "submission_04.docx": 10,
+      "submission_05.pdf": 10,
+      "submission_06.docx": 10,
+      "submission_07.docx": 10
+    },
+    "non_template_sentences_marked": 0
+  },
+  "degraded": {
+    "submission_11.pdf": {
+      "risk": "NOT_EVALUATED",
+      "status": "empty_file"
+    },
+    "submission_12.docx": {
+      "risk": "NOT_EVALUATED",
+      "status": "corrupted"
+    },
+    "pitch_15.mp4": {
+      "risk": "NOT_EVALUATED",
+      "status": "no_audio_track"
+    }
+  },
+  "risk": {
+    "rows": [
+      {
+        "document": "pitch_13.mp4",
+        "expected": "HIGH",
+        "predicted": "HIGH"
+      },
+      {
+        "document": "pitch_14.mp4",
+        "expected": "LOW",
+        "predicted": "LOW"
+      },
+      {
+        "document": "pitch_15.mp4",
+        "expected": "NOT_EVALUATED",
+        "predicted": "NOT_EVALUATED"
+      },
+      {
+        "document": "submission_01.pdf",
+        "expected": "MEDIUM",
+        "predicted": "MEDIUM"
+      },
+      {
+        "document": "submission_02.pdf",
+        "expected": "HIGH",
+        "predicted": "HIGH"
+      },
+      {
+        "document": "submission_03.docx",
+        "expected": "HIGH",
+        "predicted": "HIGH"
+      },
+      {
+        "document": "submission_04.docx",
+        "expected": "LOW",
+        "predicted": "LOW"
+      },
+      {
+        "document": "submission_05.pdf",
+        "expected": "LOW",
+        "predicted": "LOW"
+      },
+      {
+        "document": "submission_06.docx",
+        "expected": "HIGH",
+        "predicted": "HIGH"
+      },
+      {
+        "document": "submission_07.docx",
+        "expected": "HIGH",
+        "predicted": "HIGH"
+      },
+      {
+        "document": "submission_08.pdf",
+        "expected": "HIGH",
+        "predicted": "HIGH"
+      },
+      {
+        "document": "submission_09.docx",
+        "expected": "MEDIUM",
+        "predicted": "MEDIUM"
+      },
+      {
+        "document": "submission_10.pdf",
+        "expected": "MEDIUM",
+        "predicted": "MEDIUM"
+      },
+      {
+        "document": "submission_11.pdf",
+        "expected": "NOT_EVALUATED",
+        "predicted": "NOT_EVALUATED"
+      },
+      {
+        "document": "submission_12.docx",
+        "expected": "NOT_EVALUATED",
+        "predicted": "NOT_EVALUATED"
+      }
+    ],
+    "accuracy": 1.0
+  },
+  "ai": {
+    "rows": [
+      {
+        "document": "pitch_13.mp4",
+        "ai_probability": 14.4,
+        "perplexity": 146.815,
+        "stock_phrases_per_100w": 0.0,
+        "is_ai": false
+      },
+      {
+        "document": "pitch_14.mp4",
+        "ai_probability": 22.7,
+        "perplexity": 158.195,
+        "stock_phrases_per_100w": 0.0,
+        "is_ai": false
+      },
+      {
+        "document": "submission_01.pdf",
+        "ai_probability": 9.4,
+        "perplexity": 54.853,
+        "stock_phrases_per_100w": 0.0,
+        "is_ai": false
+      },
+      {
+        "document": "submission_02.pdf",
+        "ai_probability": 9.6,
+        "perplexity": 65.832,
+        "stock_phrases_per_100w": 0.0,
+        "is_ai": false
+      },
+      {
+        "document": "submission_03.docx",
+        "ai_probability": 11.0,
+        "perplexity": 61.813,
+        "stock_phrases_per_100w": 0.0,
+        "is_ai": false
+      },
+      {
+        "document": "submission_04.docx",
+        "ai_probability": 6.0,
+        "perplexity": 78.066,
+        "stock_phrases_per_100w": 0.0,
+        "is_ai": false
+      },
+      {
+        "document": "submission_05.pdf",
+        "ai_probability": 8.8,
+        "perplexity": 64.711,
+        "stock_phrases_per_100w": 0.0,
+        "is_ai": false
+      },
+      {
+        "document": "submission_06.docx",
+        "ai_probability": 9.6,
+        "perplexity": 65.832,
+        "stock_phrases_per_100w": 0.0,
+        "is_ai": false
+      },
+      {
+        "document": "submission_07.docx",
+        "ai_probability": 11.4,
+        "perplexity": 71.088,
+        "stock_phrases_per_100w": 0.0,
+        "is_ai": false
+      },
+      {
+        "document": "submission_08.pdf",
+        "ai_probability": 12.5,
+        "perplexity": 89.299,
+        "stock_phrases_per_100w": 0.0,
+        "is_ai": false
+      },
+      {
+        "document": "submission_09.docx",
+        "ai_probability": 90.5,
+        "perplexity": 21.204,
+        "stock_phrases_per_100w": 6.154,
+        "is_ai": true
+      },
+      {
+        "document": "submission_10.pdf",
+        "ai_probability": 87.8,
+        "perplexity": 21.925,
+        "stock_phrases_per_100w": 5.556,
+        "is_ai": true
+      }
+    ],
+    "threshold": 70.0,
+    "tp": 2,
+    "fp": 0,
+    "fn": 0,
+    "tn": 10,
+    "precision": 1.0,
+    "recall": 1.0,
+    "margin": 65.1
+  }
+}

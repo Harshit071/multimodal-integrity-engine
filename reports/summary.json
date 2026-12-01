@@ -1,0 +1,346 @@
+{
+  "generated_at": "2026-12-01T15:30:50+00:00",
+  "documents": 15,
+  "evaluated": 12,
+  "not_evaluated": [
+    {
+      "document_id": "pitch_15.mp4",
+      "status": "no_audio_track",
+      "reason": "Media file has no audio track to transcribe"
+    },
+    {
+      "document_id": "submission_11.pdf",
+      "status": "empty_file",
+      "reason": "File is 0 bytes"
+    },
+    {
+      "document_id": "submission_12.docx",
+      "status": "corrupted",
+      "reason": "Not a valid DOCX (ZIP container is broken)"
+    }
+  ],
+  "results": [
+    {
+      "document_id": "pitch_13.mp4",
+      "risk": "HIGH",
+      "peer_similarity_percentage": 87.7,
+      "external_similarity_percentage": 0.0,
+      "ai_generated_probability": 14.4,
+      "top_internal_source": "submission_01.pdf",
+      "top_external_source": null
+    },
+    {
+      "document_id": "pitch_14.mp4",
+      "risk": "LOW",
+      "peer_similarity_percentage": 0.0,
+      "external_similarity_percentage": 0.0,
+      "ai_generated_probability": 22.7,
+      "top_internal_source": null,
+      "top_external_source": null
+    },
+    {
+      "document_id": "pitch_15.mp4",
+      "risk": "NOT_EVALUATED",
+      "peer_similarity_percentage": 0.0,
+      "external_similarity_percentage": 0.0,
+      "ai_generated_probability": null,
+      "top_internal_source": null,
+      "top_external_source": null
+    },
+    {
+      "document_id": "submission_01.pdf",
+      "risk": "MEDIUM",
+      "peer_similarity_percentage": 18.2,
+      "external_similarity_percentage": 0.0,
+      "ai_generated_probability": 9.4,
+      "top_internal_source": "pitch_13.mp4",
+      "top_external_source": null
+    },
+    {
+      "document_id": "submission_02.pdf",
+      "risk": "HIGH",
+      "peer_similarity_percentage": 100.0,
+      "external_similarity_percentage": 0.0,
+      "ai_generated_probability": 9.6,
+      "top_internal_source": "submission_06.docx",
+      "top_external_source": null
+    },
+    {
+      "document_id": "submission_03.docx",
+      "risk": "HIGH",
+      "peer_similarity_percentage": 65.0,
+      "external_similarity_percentage": 0.0,
+      "ai_generated_probability": 11.0,
+      "top_internal_source": "submission_07.docx",
+      "top_external_source": null
+    },
+    {
+      "document_id": "submission_04.docx",
+      "risk": "LOW",
+      "peer_similarity_percentage": 0.0,
+      "external_similarity_percentage": 0.0,
+      "ai_generated_probability": 6.0,
+      "top_internal_source": null,
+      "top_external_source": null
+    },
+    {
+      "document_id": "submission_05.pdf",
+      "risk": "LOW",
+      "peer_similarity_percentage": 0.0,
+      "external_similarity_percentage": 0.0,
+      "ai_generated_probability": 8.8,
+      "top_internal_source": null,
+      "top_external_source": null
+    },
+    {
+      "document_id": "submission_06.docx",
+      "risk": "HIGH",
+      "peer_similarity_percentage": 100.0,
+      "external_similarity_percentage": 0.0,
+      "ai_generated_probability": 9.6,
+      "top_internal_source": "submission_02.pdf",
+      "top_external_source": null
+    },
+    {
+      "document_id": "submission_07.docx",
+      "risk": "HIGH",
+      "peer_similarity_percentage": 59.6,
+      "external_similarity_percentage": 0.0,
+      "ai_generated_probability": 11.4,
+      "top_internal_source": "submission_03.docx",
+      "top_external_source": null
+    },
+    {
+      "document_id": "submission_08.pdf",
+      "risk": "HIGH",
+      "peer_similarity_percentage": 0.0,
+      "external_similarity_percentage": 53.8,
+      "ai_generated_probability": 12.5,
+      "top_internal_source": null,
+      "top_external_source": "supply_chain_resilience.md"
+    },
+    {
+      "document_id": "submission_09.docx",
+      "risk": "MEDIUM",
+      "peer_similarity_percentage": 0.0,
+      "external_similarity_percentage": 0.0,
+      "ai_generated_probability": 90.5,
+      "top_internal_source": null,
+      "top_external_source": null
+    },
+    {
+      "document_id": "submission_10.pdf",
+      "risk": "MEDIUM",
+      "peer_similarity_percentage": 0.0,
+      "external_similarity_percentage": 0.0,
+      "ai_generated_probability": 87.8,
+      "top_internal_source": null,
+      "top_external_source": null
+    },
+    {
+      "document_id": "submission_11.pdf",
+      "risk": "NOT_EVALUATED",
+      "peer_similarity_percentage": 0.0,
+      "external_similarity_percentage": 0.0,
+      "ai_generated_probability": null,
+      "top_internal_source": null,
+      "top_external_source": null
+    },
+    {
+      "document_id": "submission_12.docx",
+      "risk": "NOT_EVALUATED",
+      "peer_similarity_percentage": 0.0,
+      "external_similarity_percentage": 0.0,
+      "ai_generated_probability": null,
+      "top_internal_source": null,
+      "top_external_source": null
+    }
+  ],
+  "peer_overlap_matrix": {
+    "pitch_13.mp4": {
+      "pitch_14.mp4": 0.0,
+      "submission_01.pdf": 87.7,
+      "submission_02.pdf": 0.0,
+      "submission_03.docx": 0.0,
+      "submission_04.docx": 0.0,
+      "submission_05.pdf": 0.0,
+      "submission_06.docx": 0.0,
+      "submission_07.docx": 0.0,
+      "submission_08.pdf": 0.0,
+      "submission_09.docx": 0.0,
+      "submission_10.pdf": 0.0
+    },
+    "pitch_14.mp4": {
+      "pitch_13.mp4": 0.0,
+      "submission_01.pdf": 0.0,
+      "submission_02.pdf": 0.0,
+      "submission_03.docx": 0.0,
+      "submission_04.docx": 0.0,
+      "submission_05.pdf": 0.0,
+      "submission_06.docx": 0.0,
+      "submission_07.docx": 0.0,
+      "submission_08.pdf": 0.0,
+      "submission_09.docx": 0.0,
+      "submission_10.pdf": 0.0
+    },
+    "submission_01.pdf": {
+      "pitch_13.mp4": 18.2,
+      "pitch_14.mp4": 0.0,
+      "submission_02.pdf": 0.0,
+      "submission_03.docx": 0.0,
+      "submission_04.docx": 0.0,
+      "submission_05.pdf": 0.0,
+      "submission_06.docx": 0.0,
+      "submission_07.docx": 0.0,
+      "submission_08.pdf": 0.0,
+      "submission_09.docx": 0.0,
+      "submission_10.pdf": 0.0
+    },
+    "submission_02.pdf": {
+      "pitch_13.mp4": 0.0,
+      "pitch_14.mp4": 0.0,
+      "submission_01.pdf": 0.0,
+      "submission_03.docx": 0.0,
+      "submission_04.docx": 0.0,
+      "submission_05.pdf": 0.0,
+      "submission_06.docx": 100.0,
+      "submission_07.docx": 0.0,
+      "submission_08.pdf": 0.0,
+      "submission_09.docx": 0.0,
+      "submission_10.pdf": 0.0
+    },
+    "submission_03.docx": {
+      "pitch_13.mp4": 0.0,
+      "pitch_14.mp4": 0.0,
+      "submission_01.pdf": 0.0,
+      "submission_02.pdf": 0.0,
+      "submission_04.docx": 0.0,
+      "submission_05.pdf": 0.0,
+      "submission_06.docx": 0.0,
+      "submission_07.docx": 65.0,
+      "submission_08.pdf": 0.0,
+      "submission_09.docx": 0.0,
+      "submission_10.pdf": 0.0
+    },
+    "submission_04.docx": {
+      "pitch_13.mp4": 0.0,
+      "pitch_14.mp4": 0.0,
+      "submission_01.pdf": 0.0,
+      "submission_02.pdf": 0.0,
+      "submission_03.docx": 0.0,
+      "submission_05.pdf": 0.0,
+      "submission_06.docx": 0.0,
+      "submission_07.docx": 0.0,
+      "submission_08.pdf": 0.0,
+      "submission_09.docx": 0.0,
+      "submission_10.pdf": 0.0
+    },
+    "submission_05.pdf": {
+      "pitch_13.mp4": 0.0,
+      "pitch_14.mp4": 0.0,
+      "submission_01.pdf": 0.0,
+      "submission_02.pdf": 0.0,
+      "submission_03.docx": 0.0,
+      "submission_04.docx": 0.0,
+      "submission_06.docx": 0.0,
+      "submission_07.docx": 0.0,
+      "submission_08.pdf": 0.0,
+      "submission_09.docx": 0.0,
+      "submission_10.pdf": 0.0
+    },
+    "submission_06.docx": {
+      "pitch_13.mp4": 0.0,
+      "pitch_14.mp4": 0.0,
+      "submission_01.pdf": 0.0,
+      "submission_02.pdf": 100.0,
+      "submission_03.docx": 0.0,
+      "submission_04.docx": 0.0,
+      "submission_05.pdf": 0.0,
+      "submission_07.docx": 0.0,
+      "submission_08.pdf": 0.0,
+      "submission_09.docx": 0.0,
+      "submission_10.pdf": 0.0
+    },
+    "submission_07.docx": {
+      "pitch_13.mp4": 0.0,
+      "pitch_14.mp4": 0.0,
+      "submission_01.pdf": 0.0,
+      "submission_02.pdf": 0.0,
+      "submission_03.docx": 59.6,
+      "submission_04.docx": 0.0,
+      "submission_05.pdf": 0.0,
+      "submission_06.docx": 0.0,
+      "submission_08.pdf": 0.0,
+      "submission_09.docx": 0.0,
+      "submission_10.pdf": 0.0
+    },
+    "submission_08.pdf": {
+      "pitch_13.mp4": 0.0,
+      "pitch_14.mp4": 0.0,
+      "submission_01.pdf": 0.0,
+      "submission_02.pdf": 0.0,
+      "submission_03.docx": 0.0,
+      "submission_04.docx": 0.0,
+      "submission_05.pdf": 0.0,
+      "submission_06.docx": 0.0,
+      "submission_07.docx": 0.0,
+      "submission_09.docx": 0.0,
+      "submission_10.pdf": 0.0
+    },
+    "submission_09.docx": {
+      "pitch_13.mp4": 0.0,
+      "pitch_14.mp4": 0.0,
+      "submission_01.pdf": 0.0,
+      "submission_02.pdf": 0.0,
+      "submission_03.docx": 0.0,
+      "submission_04.docx": 0.0,
+      "submission_05.pdf": 0.0,
+      "submission_06.docx": 0.0,
+      "submission_07.docx": 0.0,
+      "submission_08.pdf": 0.0,
+      "submission_10.pdf": 0.0
+    },
+    "submission_10.pdf": {
+      "pitch_13.mp4": 0.0,
+      "pitch_14.mp4": 0.0,
+      "submission_01.pdf": 0.0,
+      "submission_02.pdf": 0.0,
+      "submission_03.docx": 0.0,
+      "submission_04.docx": 0.0,
+      "submission_05.pdf": 0.0,
+      "submission_06.docx": 0.0,
+      "submission_07.docx": 0.0,
+      "submission_08.pdf": 0.0,
+      "submission_09.docx": 0.0
+    }
+  },
+  "config": {
+    "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+    "whisper_model": "base",
+    "whisper_compute_type": "int8",
+    "whisper_language": "en",
+    "ai_lm_model": "distilgpt2",
+    "device": "cpu",
+    "max_media_seconds": 600,
+    "min_document_words": 15,
+    "min_sentence_words": 5,
+    "chunk_max_tokens": 128,
+    "chunk_overlap_sentences": 1,
+    "index_type": "flat",
+    "retrieval_top_k": 8,
+    "chunk_candidate_threshold": 0.55,
+    "chunk_match_threshold": 0.82,
+    "sentence_match_threshold": 0.88,
+    "sentence_support_threshold": 0.55,
+    "verbatim_jaccard": 0.8,
+    "near_verbatim_jaccard": 0.5,
+    "boilerplate_enabled": true,
+    "boilerplate_similarity": 0.92,
+    "boilerplate_min_docs": 3,
+    "ai_min_words": 80,
+    "risk_high_similarity_pct": 25.0,
+    "risk_medium_similarity_pct": 8.0,
+    "risk_ai_flag_pct": 70.0,
+    "max_matches_in_markdown": 10
+  }
+}
