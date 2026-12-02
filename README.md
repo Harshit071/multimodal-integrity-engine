@@ -23,10 +23,11 @@ The dataset is small and I built it myself, so these numbers show the pipeline w
 
 ## 1. Setup
 
-Requirements: Python 3.9+, `ffmpeg`/`ffprobe` on PATH (for MP4), about 1.5 GB of disk for packages and 580 MB for models. CPU only; no GPU or paid API needed.
+Requirements: Python 3.11+ (tested on 3.11.5; the pinned numpy, torch, transformers and PyMuPDF releases need 3.11), `ffmpeg`/`ffprobe` on PATH (for MP4), about 1.5 GB of disk for packages and 580 MB for models. CPU only; no GPU or paid API needed.
 
 ```bash
 ./setup.sh                    # creates .venv, installs requirements, downloads the 3 models
+# if your default python3 is older than 3.11:  PYTHON=python3.11 ./setup.sh
 source .venv/bin/activate
 python run_integrity_check.py --input_dir ./sample_submissions --output_dir ./reports
 ```
