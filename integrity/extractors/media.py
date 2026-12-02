@@ -10,15 +10,18 @@ import json
 import logging
 import shutil
 import subprocess
-import tempfile
 from functools import lru_cache
 from pathlib import Path
+
+import numpy as np
 
 from ..config import Config
 from ..models import Block, Status
 from .errors import ExtractionError
 
 log = logging.getLogger(__name__)
+
+SAMPLE_RATE = 16000  # Whisper's expected input rate
 
 
 def _require(binary: str) -> str:
@@ -58,25 +61,31 @@ def extract_media(path: Path, cfg: Config) -> tuple[list[Block], dict]:
     if not audio_streams:
         raise ExtractionError(Status.NO_AUDIO, "Media file has no audio track to transcribe")
 
-    with tempfile.TemporaryDirectory() as tmp:
-        wav = Path(tmp) / "audio.wav"
-        cmd = [_require("ffmpeg"), "-y", "-loglevel", "error", "-i", str(path), "-vn",
-               "-ac", "1", "-ar", "16000", "-t", str(cfg.max_media_seconds), str(wav)]
-        proc = subprocess.run(cmd, capture_output=True, text=True, timeout=300)
-        if proc.returncode != 0 or not wav.exists():
-            raise ExtractionError(Status.CORRUPTED,
-                                  f"ffmpeg audio extraction failed: {proc.stderr.strip()[:200]}")
-        if duration > cfg.max_media_seconds:
-            log.warning("%s is %.0fs long; only the first %ds are transcribed",
-                        path.name, duration, cfg.max_media_seconds)
-            meta["truncated_at_seconds"] = cfg.max_media_seconds
+    # ffmpeg decodes straight to 16 kHz mono float32 PCM and we hand Whisper the
+    # array. Passing a file path would make faster-whisper decode it with PyAV,
+    # whose API changes between releases (av 19 removed an argument that
+    # faster-whisper 1.2.1 passes), so PyAV is never used for decoding here.
+    cmd = [_require("ffmpeg"), "-nostdin", "-loglevel", "error", "-i", str(path), "-vn",
+           "-ac", "1", "-ar", str(SAMPLE_RATE), "-t", str(cfg.max_media_seconds),
+           "-f", "f32le", "-acodec", "pcm_f32le", "-"]
+    proc = subprocess.run(cmd, capture_output=True, timeout=300)
+    if proc.returncode != 0:
+        err = proc.stderr.decode("utf-8", errors="replace").strip()[:200]
+        raise ExtractionError(Status.CORRUPTED, f"ffmpeg audio extraction failed: {err}")
+    audio = np.frombuffer(proc.stdout, dtype=np.float32)
+    if duration > cfg.max_media_seconds:
+        log.warning("%s is %.0fs long; only the first %ds are transcribed",
+                    path.name, duration, cfg.max_media_seconds)
+        meta["truncated_at_seconds"] = cfg.max_media_seconds
+    if audio.size < SAMPLE_RATE // 10:  # under 0.1 s of samples
+        raise ExtractionError(Status.EMPTY_TRANSCRIPT, "Audio track is empty")
 
-        device = "cpu" if cfg.device == "mps" else cfg.device  # CTranslate2 has no MPS
-        model = _whisper(cfg.whisper_model, device, cfg.whisper_compute_type)
-        segments, asr_info = model.transcribe(str(wav), language=cfg.whisper_language,
-                                              vad_filter=True, beam_size=5)
-        blocks = [Block(text=s.text, start=s.start, end=s.end, paragraph=i)
-                  for i, s in enumerate(segments, start=1) if s.text.strip()]
+    device = "cpu" if cfg.device == "mps" else cfg.device  # CTranslate2 has no MPS
+    model = _whisper(cfg.whisper_model, device, cfg.whisper_compute_type)
+    segments, asr_info = model.transcribe(audio, language=cfg.whisper_language,
+                                          vad_filter=True, beam_size=5)
+    blocks = [Block(text=s.text, start=s.start, end=s.end, paragraph=i)
+              for i, s in enumerate(segments, start=1) if s.text.strip()]
 
     meta.update({"asr_model": f"whisper-{cfg.whisper_model}",
                  "asr_language": asr_info.language,

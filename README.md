@@ -34,7 +34,7 @@ python run_integrity_check.py --input_dir ./sample_submissions --output_dir ./re
 Other commands:
 
 ```bash
-python -m pytest                     # 19 unit tests, no model download needed
+python -m pytest                     # 20 tests; the MP4 test uses the cached Whisper model
 python scripts/evaluate.py           # metrics, sweep, ablations -> evaluation/results.md
 python scripts/edge_cases.py         # hidden edge cases + collusion-ring experiment
 python scripts/build_dataset.py      # regenerate sample_submissions/ (needs macOS `say` or espeak-ng)
@@ -70,7 +70,7 @@ Every JSON report contains the fields from the brief's schema (`document_id`, `t
     "query_passage": "Our recommendation is to acquire the oat milk start-up rather than build ...",
     "matched_passage": "Our recommendation is to acquire the oat milk startup rather than build ...",
     "location": {"query_page": 2, "query_paragraph": 6,
-                 "matched_timestamp": "00:00:03 - 00:00:26"},
+                 "matched_timestamp": "00:00:03 - 00:00:27"},
     "sentence_alignments": [{"query_sentence": "...", "matched_sentence": "...", "cosine": 0.974}]
   }],
   "explanations": "Internal overlap 18.2%: pitch_13.mp4 (18.2% of text, 1 passage, verbatim). ..."
@@ -155,7 +155,7 @@ A heuristic with fixed constants, no training, and a per-signal breakdown in eve
 
 | Signal | Why it helps | Weight |
 |---|---|---|
-| Perplexity under distilgpt2 | LLM text is predictable: 21 to 22 on the AI samples vs. 55 to 158 on the others | 0.45 |
+| Perplexity under distilgpt2 | LLM text is predictable: 21 to 22 on the AI samples vs. 55 to 185 on the others | 0.45 |
 | Sentence length variation (std/mean) | LLM sentences are uniform in length | 0.20 |
 | Stock LLM phrases per 100 words ("it is important to note", "holistic", ...) | Common LLM phrasing | 0.35 |
 | Burstiness (std of per-sentence log-perplexity) | Reported only. It did not separate the classes on this data | 0 |

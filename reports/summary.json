@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T15:30:50+00:00",
+  "generated_at": "2026-12-02T07:18:25+00:00",
   "documents": 15,
   "evaluated": 12,
   "not_evaluated": [
@@ -34,7 +34,7 @@
       "risk": "LOW",
       "peer_similarity_percentage": 0.0,
       "external_similarity_percentage": 0.0,
-      "ai_generated_probability": 22.7,
+      "ai_generated_probability": 22.6,
       "top_internal_source": null,
       "top_external_source": null
     },

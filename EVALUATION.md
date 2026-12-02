@@ -31,7 +31,7 @@ Precision 1.00, recall 1.00.
 |---|---|---|---|
 | submission_02.pdf / submission_06.docx | exact copy across formats | 100.0% | verbatim, Jaccard 1.00 |
 | submission_03.docx / submission_07.docx | paraphrase | 65.0% | passage cosine 0.91, Jaccard 0.26 |
-| submission_01.pdf / pitch_13.mp4 | MP4 reads PDF page 2 | 87.7% of the transcript | PDF p.2 para 6 vs 00:00:03 to 00:00:26, cosine 0.92 |
+| submission_01.pdf / pitch_13.mp4 | MP4 reads PDF page 2 | 87.7% of the transcript | PDF p.2 para 6 vs 00:00:03 to 00:00:27, cosine 0.92 |
 
 ### External pairs
 
@@ -56,7 +56,7 @@ TP 2, FP 0, FN 0, TN 10. The lowest AI-sample score is 65 points above the highe
 |---|---|---|---|---|
 | submission_09.docx | 90.5% | 21.2 | 6.15 | AI |
 | submission_10.pdf | 87.8% | 21.9 | 5.56 | AI |
-| pitch_14.mp4 | 22.7% | 158.2 | 0.00 | human-style |
+| pitch_14.mp4 | 22.6% | 184.9 | 0.00 | human-style |
 | pitch_13.mp4 | 14.4% | 146.8 | 0.00 | human-style |
 | submission_08.pdf | 12.5% | 89.3 | 0.00 | human-style |
 | other 7 documents | 6.0% to 11.4% | 54.9 to 78.1 | 0.00 | human-style |
@@ -134,7 +134,7 @@ Fix: normalize numbers to digits on both sides before lexical metrics, give Whis
 Every text in the dataset, including the "human-style" ones, was written with an LLM. I wrote the human-style samples in a plain, specific student voice and the AI samples in the default LLM register. The stock-phrase list was also written by me. So:
 
 * The stock-phrase signal is 1.0 on both AI samples and 0.0 on all others. It contributes 35% of the score and is partly circular.
-* The real separation comes from perplexity (21 to 22 vs. 55 to 158). That is a meaningful signal, but it also flags human writing that is plain and formulaic (template-like answers, non-native writers using textbook phrasing) and misses LLM text that has been prompted to sound casual or lightly edited.
+* The real separation comes from perplexity (21 to 22 vs. 55 to 185). That is a meaningful signal, but it also flags human writing that is plain and formulaic (template-like answers, non-native writers using textbook phrasing) and misses LLM text that has been prompted to sound casual or lightly edited.
 * Burstiness did not separate the classes (0.76 to 1.05 for both groups) and has weight 0.
 
 Fix: calibrate on a labelled set of real student submissions and fresh LLM outputs from several models, report a calibrated probability with an interval, and keep the rule that AI likelihood alone never produces HIGH.

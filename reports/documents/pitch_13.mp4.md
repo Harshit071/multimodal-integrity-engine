@@ -17,11 +17,11 @@ Internal overlap 87.7%: submission_01.pdf (87.7% of text, 1 passage, verbatim). 
 
 | # | Source | Query location | Source location | Cosine | Word Jaccard | Type |
 |---|---|---|---|---|---|---|
-| 1 | `submission_01.pdf` | 00:00:03 - 00:00:26 | p.2, para 6 | 0.92 | 0.88 | verbatim |
+| 1 | `submission_01.pdf` | 00:00:03 - 00:00:27 | p.2, para 6 | 0.92 | 0.88 | verbatim |
 
 ### 1. `submission_01.pdf` (verbatim, cosine 0.92)
 
-**This submission** (00:00:03 - 00:00:26):
+**This submission** (00:00:03 - 00:00:27):
 
 > Our recommendation is to acquire the oat milk startup rather than build a range from scratch. Building in-house would take roughly 18 months because riverband has no oat processing line, no supplier contracts for oats, and no brand permission to sell outside dairy. Buying gets the cooperative a working plant, a recipe that already passed consumer tests, and a team that knows the category.
 

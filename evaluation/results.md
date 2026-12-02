@@ -36,13 +36,13 @@ Coverage: submission_08.pdf -> supply_chain_resilience.md: 53.8%
 
 ## AI-generated text detection
 
-Threshold 70%: TP 2, FP 0, FN 0, TN 10 (precision 1.00, recall 1.00). Margin between lowest AI and highest non-AI score: 65.1 points.
+Threshold 70%: TP 2, FP 0, FN 0, TN 10 (precision 1.00, recall 1.00). Margin between lowest AI and highest non-AI score: 65.2 points.
 
 | Document | AI probability | distilgpt2 perplexity | Stock phrases / 100 words | Ground truth |
 |---|---|---|---|---|
 | submission_09.docx | 90.5% | 21.2 | 6.15 | AI |
 | submission_10.pdf | 87.8% | 21.9 | 5.56 | AI |
-| pitch_14.mp4 | 22.7% | 158.2 | 0.00 | human-style |
+| pitch_14.mp4 | 22.6% | 184.9 | 0.00 | human-style |
 | pitch_13.mp4 | 14.4% | 146.8 | 0.00 | human-style |
 | submission_08.pdf | 12.5% | 89.3 | 0.00 | human-style |
 | submission_07.docx | 11.4% | 71.1 | 0.00 | human-style |

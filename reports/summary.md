@@ -1,6 +1,6 @@
 # Batch integrity summary
 
-12 of 15 files evaluated (2026-12-01T15:30:50+00:00).
+12 of 15 files evaluated (2026-12-02T07:18:25+00:00).
 
 | File | Risk | Peer % | External % | AI % | Top internal source | Top external source | Report |
 |---|---|---|---|---|---|---|---|
@@ -13,7 +13,7 @@
 | `submission_01.pdf` | MEDIUM | 18.2 | 0.0 | 9.4 | pitch_13.mp4 | - | [md](documents/submission_01.pdf.md) |
 | `submission_09.docx` | MEDIUM | 0.0 | 0.0 | 90.5 | - | - | [md](documents/submission_09.docx.md) |
 | `submission_10.pdf` | MEDIUM | 0.0 | 0.0 | 87.8 | - | - | [md](documents/submission_10.pdf.md) |
-| `pitch_14.mp4` | LOW | 0.0 | 0.0 | 22.7 | - | - | [md](documents/pitch_14.mp4.md) |
+| `pitch_14.mp4` | LOW | 0.0 | 0.0 | 22.6 | - | - | [md](documents/pitch_14.mp4.md) |
 | `submission_04.docx` | LOW | 0.0 | 0.0 | 6.0 | - | - | [md](documents/submission_04.docx.md) |
 | `submission_05.pdf` | LOW | 0.0 | 0.0 | 8.8 | - | - | [md](documents/submission_05.pdf.md) |
 | `pitch_15.mp4` | NOT_EVALUATED | 0.0 | 0.0 | - | - | - | [md](documents/pitch_15.mp4.md) |

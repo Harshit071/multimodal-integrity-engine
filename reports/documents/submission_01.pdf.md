@@ -17,7 +17,7 @@ Internal overlap 18.2%: pitch_13.mp4 (18.2% of text, 1 passage, verbatim). No ov
 
 | # | Source | Query location | Source location | Cosine | Word Jaccard | Type |
 |---|---|---|---|---|---|---|
-| 1 | `pitch_13.mp4` | p.2, para 6 | 00:00:03 - 00:00:26 | 0.92 | 0.88 | verbatim |
+| 1 | `pitch_13.mp4` | p.2, para 6 | 00:00:03 - 00:00:27 | 0.92 | 0.88 | verbatim |
 
 ### 1. `pitch_13.mp4` (verbatim, cosine 0.92)
 
@@ -25,7 +25,7 @@ Internal overlap 18.2%: pitch_13.mp4 (18.2% of text, 1 passage, verbatim). No ov
 
 > Our recommendation is to acquire the oat milk start-up rather than build a range from scratch. Building in-house would take roughly eighteen months because Riverbend has no oat processing line, no supplier contracts for oats, and no brand permission to sell outside dairy. Buying gets the cooperative a working plant, a recipe that already passed consumer tests, and a team that knows the category.
 
-**Source** `pitch_13.mp4` (00:00:03 - 00:00:26):
+**Source** `pitch_13.mp4` (00:00:03 - 00:00:27):
 
 > Our recommendation is to acquire the oat milk startup rather than build a range from scratch. Building in-house would take roughly 18 months because riverband has no oat processing line, no supplier contracts for oats, and no brand permission to sell outside dairy. Buying gets the cooperative a working plant, a recipe that already passed consumer tests, and a team that knows the category.
 

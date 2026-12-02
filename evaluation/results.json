@@ -610,8 +610,8 @@
       },
       {
         "document": "pitch_14.mp4",
-        "ai_probability": 22.7,
-        "perplexity": 158.195,
+        "ai_probability": 22.6,
+        "perplexity": 184.864,
         "stock_phrases_per_100w": 0.0,
         "is_ai": false
       },
@@ -693,6 +693,6 @@
     "tn": 10,
     "precision": 1.0,
     "recall": 1.0,
-    "margin": 65.1
+    "margin": 65.2
   }
 }

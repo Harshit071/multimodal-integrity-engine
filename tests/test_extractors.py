@@ -1,5 +1,6 @@
 import shutil
 import subprocess
+from pathlib import Path
 
 import pymupdf
 import pytest
@@ -60,3 +61,18 @@ def test_video_without_audio_track(tmp_path, cfg):
                     "color=c=black:s=64x64:r=5", "-t", "2", "-an", str(path)], check=True)
     doc = extract_document(path, cfg)
     assert doc.status is Status.NO_AUDIO
+
+
+SAMPLE_VIDEO = Path(__file__).resolve().parent.parent / "sample_submissions" / "pitch_13.mp4"
+
+
+@pytest.mark.skipif(not shutil.which("ffmpeg") or not SAMPLE_VIDEO.exists(),
+                    reason="ffmpeg or sample video missing")
+def test_spoken_video_is_transcribed_with_timestamps(cfg):
+    """Regression test: a broken PyAV/faster-whisper combination used to turn
+    every spoken MP4 into status 'corrupted'. Downloads Whisper on first run."""
+    pytest.importorskip("faster_whisper")
+    doc = extract_document(SAMPLE_VIDEO, cfg)
+    assert doc.status is Status.OK, doc.message
+    assert "oat milk" in doc.text.lower()
+    assert doc.sentences[-1].end > 20  # 30 s clip, timestamps survive
