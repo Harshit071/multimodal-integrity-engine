@@ -282,4 +282,4 @@ evaluation/                 output of scripts/evaluate.py
 
 ## 8. AI assistance disclosure
 
-This project was built with Claude Code (Anthropic) as a coding assistant for scaffolding modules, writing the synthetic dataset texts (including the two deliberately AI-generated samples), writing tests and drafting documentation. Design choices, thresholds and every reported number come from running the code in this repository, and the evaluation scripts reproduce them.
+As permitted by the assessment rules, I used an AI coding assistant while building this project: for writing code, generating the synthetic dataset texts (including the two deliberately AI-generated samples), running the threshold experiments, writing tests and drafting documentation. I reviewed the outputs, reproduced every result locally, and tested a clean install, which is how the PyAV / faster-whisper incompatibility was found and fixed. Every reported number comes from running the code in this repository, and the evaluation scripts reproduce them. I can explain the design decisions and code in a technical discussion.
